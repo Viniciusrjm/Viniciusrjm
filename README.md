@@ -37,8 +37,8 @@ Strong code quality mindset, with secure coding knowledge validated by Cisco Net
 
 ## 📫 Contact
 
-📧 your-email@example.com  
-💼 LinkedIn: (add your link here)
+📧 Viniciusrian55@hotmail.com  
+💼 LinkedIn: (https://www.linkedin.com/in/vinicius-rian-de-jesus-moreira-49b59026b/)
 
 
 ##

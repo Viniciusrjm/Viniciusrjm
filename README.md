@@ -26,16 +26,6 @@ Strong code quality mindset, with secure coding knowledge validated by Cisco Net
 | **Methodologies** | Agile (Scrum/Kanban), MVC Pattern |
 
 ---
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Viniciusrjm&show_icons=true&theme=tokyonight)
-
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Viniciusrjm&layout=compact&theme=tokyonight)
-
----
-
 ## 🚀 Featured Projects
 
 🔐 Authentication System with JWT  
